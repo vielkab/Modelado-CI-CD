@@ -3,6 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel 
 from typing import List
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Api Vacacional de futbol El Niño Moi",
     description="Una API para la gestion de cupos e inscripciones con CRUD Completo",
